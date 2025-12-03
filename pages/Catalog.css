@@ -1,0 +1,38 @@
+/* Main container */
+.catalog-container {
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  animation: fadeIn 0.7s ease;
+}
+
+/* Title */
+.catalog-title {
+  text-align: center;
+  font-size: 2.2rem;
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+.catalog-title span {
+  color: #ff6b35; /* bright highlight */
+}
+
+/* Product grid */
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
